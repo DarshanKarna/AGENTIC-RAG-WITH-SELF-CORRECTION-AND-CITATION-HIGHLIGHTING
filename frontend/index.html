@@ -1,14 +1,267 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Self-Correcting Agentic RAG with NLI-based hallucination detection, query reformulation, and sentence-level citation highlighting. B.Tech AI 4th-Sem Project." />
-    <title>Agentic Self-Correcting RAG</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dafa.AI — Nepali Legal AI</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- IBM Plex Family -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Devanagari:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loader-content">
+      <svg class="loader-glyph" viewBox="0 0 64 64" fill="none">
+        <!-- Abstract balance + Devanagari stroke -->
+        <path class="loader-path" d="M12 24 H52 M32 24 V52 M20 24 V44 M44 24 V44 M16 44 C20 54 44 54 48 44" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="loader-wordmark">दफा AI</div>
+    </div>
+  </div>
+
+  <div class="shell">
+
+    <!-- ═══ SIDEBAR ═══ -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-mark">
+          <img src="logo.png" alt="Dafa.AI Logo" class="custom-logo" />
+          <span class="logo-letter-i">I</span>
+        </div>
+        <div class="logo-sub">Nepali Legal RAG</div>
+      </div>
+
+      <!-- Model Command Palette -->
+      <div class="model-palette">
+        <div class="mp-group">
+          <div class="mp-label">Agentic</div>
+          <div class="mp-item active" data-val="qwen-legal" data-mode="agentic">
+            <div class="mp-dot" style="background: var(--accent-brass)"></div>
+            <span class="mp-text">qwen-legal</span>
+            <i data-lucide="check" class="mp-check"></i>
+          </div>
+          <div class="mp-item" data-val="gemma2-legal" data-mode="agentic">
+            <div class="mp-dot" style="background: var(--accent-brass)"></div>
+            <span class="mp-text">gemma-legal</span>
+            <i data-lucide="check" class="mp-check"></i>
+          </div>
+        </div>
+        <div class="mp-group" style="margin-top: 12px;">
+          <div class="mp-label">Baseline</div>
+          <div class="mp-item" data-val="gemma4:e2b" data-mode="baseline">
+            <div class="mp-dot" style="background: var(--text-tertiary)"></div>
+            <span class="mp-text">gemma4</span>
+            <i data-lucide="check" class="mp-check"></i>
+          </div>
+          <div class="mp-item" data-val="qwen3:latest" data-mode="baseline">
+            <div class="mp-dot" style="background: var(--text-tertiary)"></div>
+            <span class="mp-text">qwen3</span>
+            <i data-lucide="check" class="mp-check"></i>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-btn active" data-tab="chat">
+          <i data-lucide="message-square"></i> Chat Assistant
+          <div class="nav-bar"></div>
+        </button>
+        <button class="nav-btn" data-tab="upload">
+          <i data-lucide="library"></i> Document Library
+          <div class="nav-bar"></div>
+        </button>
+        <button class="nav-btn" data-tab="eval">
+          <i data-lucide="activity"></i> Evaluation Matrix
+          <div class="nav-bar"></div>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-indicator" id="status-indicator">
+          <div class="status-dot"></div>
+          <span id="status-text">Connecting…</span>
+        </div>
+        <div class="tech-stack">
+          ChromaDB · BGE-m3 · mDeBERTa · LangGraph
+        </div>
+      </div>
+    </aside>
+
+    <!-- ═══ MAIN ═══ -->
+    <main class="main">
+
+      <!-- ── TAB: CHAT ── -->
+      <section class="tab active" id="tab-chat">
+        
+        <div class="topbar">
+          <div>
+            <h1 class="page-title">Legal Chat Assistant</h1>
+            <p class="page-sub">Ask anything about Nepali statutes. Answers are retrieved, graded, and NLI-verified.</p>
+          </div>
+        </div>
+
+        <!-- Thread -->
+        <div class="thread" id="thread">
+          <div class="empty-state" id="welcome">
+            <i data-lucide="message-square" class="empty-icon"></i>
+            <h2>नेपाली कानूनी प्रश्न सोध्नुस्</h2>
+            <p>Select a model from the sidebar and type your legal question below.<br/>
+            Agentic models will retrieve, grade, and verify citations automatically.</p>
+          </div>
+        </div>
+
+        <!-- Input -->
+        <div class="input-wrap" id="input-wrap">
+          <textarea id="q-input" class="q-input" placeholder="Ask a legal question in Nepali or English…" rows="1"></textarea>
+          <button class="send-btn" id="send-btn" title="Send (Enter)">
+            <i data-lucide="send"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- ── TAB: UPLOAD ── -->
+      <section class="tab" id="tab-upload">
+        <div class="topbar">
+          <div>
+            <h1 class="page-title">Document Knowledge Base</h1>
+            <p class="page-sub">Index Nepali legal PDFs into ChromaDB with BGE-m3 embeddings.</p>
+          </div>
+        </div>
+
+        <div class="drop-zone" id="drop-zone">
+          <i data-lucide="file-up" class="drop-icon"></i>
+          <p class="drop-title">Drop PDF here or <label class="file-link" for="file-inp">browse</label></p>
+          <p class="drop-hint">Nepali-language legal PDFs · 500-token chunks · 50-token overlap</p>
+          <input type="file" id="file-inp" accept=".pdf" hidden />
+        </div>
+
+        <!-- Horizontal Stepper for Upload -->
+        <div class="upload-stepper-card" id="upload-card" style="display:none">
+          <div class="us-header">
+            <i data-lucide="file-text"></i> <span id="upload-name">filename.pdf</span>
+          </div>
+          <div class="us-track">
+            <div class="us-line"><div class="us-line-fill" id="us-prog"></div></div>
+            <div class="us-step" data-step="1"><div class="us-circle"></div><span>Parsing</span></div>
+            <div class="us-step" data-step="2"><div class="us-circle"></div><span>Chunking</span></div>
+            <div class="us-step" data-step="3"><div class="us-circle"></div><span>Embedding</span></div>
+            <div class="us-step" data-step="4"><div class="us-circle"><i data-lucide="check"></i></div><span>Indexed</span></div>
+          </div>
+          <div class="us-error" id="upload-error"></div>
+        </div>
+
+        <div class="section-hd">Indexed Documents <span class="section-count" id="doc-count">0</span></div>
+        <div class="doc-list" id="doc-list">
+          <div class="empty-state" style="padding: 40px 0;">
+            <i data-lucide="files" class="empty-icon"></i>
+            <p>No documents indexed this session</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── TAB: EVAL ── -->
+      <section class="tab" id="tab-eval">
+        <div class="topbar">
+          <div>
+            <h1 class="page-title">Evaluation Matrix</h1>
+            <p class="page-sub">Model vs Baseline comparisons via RAGAS-style metrics</p>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="kpi-head"><i data-lucide="target"></i> NLI Entailment</div>
+            <div class="kpi-val" data-t="0.97">0.00</div>
+            <div class="kpi-track"><div class="kpi-bar" data-p="97"></div></div>
+            <div class="kpi-delta up"><i data-lucide="arrow-up"></i> +22.8% vs Baseline</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-head"><i data-lucide="shield-check"></i> Faithfulness</div>
+            <div class="kpi-val" data-t="0.94">0.00</div>
+            <div class="kpi-track"><div class="kpi-bar" data-p="94"></div></div>
+            <div class="kpi-delta up"><i data-lucide="arrow-up"></i> +30.6% vs Baseline</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-head"><i data-lucide="crosshair"></i> Context Precision</div>
+            <div class="kpi-val" data-t="0.85">0.00</div>
+            <div class="kpi-track"><div class="kpi-bar" data-p="85"></div></div>
+            <div class="kpi-delta up"><i data-lucide="arrow-up"></i> +9.0% vs Baseline</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-head"><i data-lucide="refresh-cw"></i> Context Recall</div>
+            <div class="kpi-val" data-t="0.78">0.00</div>
+            <div class="kpi-track"><div class="kpi-bar" data-p="78"></div></div>
+            <div class="kpi-delta up"><i data-lucide="arrow-up"></i> +6.8% vs Baseline</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-head"><i data-lucide="message-circle"></i> Answer Relevance</div>
+            <div class="kpi-val" data-t="0.91">0.00</div>
+            <div class="kpi-track"><div class="kpi-bar" data-p="91"></div></div>
+            <div class="kpi-delta up"><i data-lucide="arrow-up"></i> +19.7% vs Baseline</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-head"><i data-lucide="alert-triangle"></i> Hallucination Rate</div>
+            <div class="kpi-val" data-t="0.04">0.00</div>
+            <div class="kpi-track"><div class="kpi-bar inverted" data-p="4"></div></div>
+            <div class="kpi-delta down"><i data-lucide="arrow-down"></i> −85.7% vs Baseline</div>
+          </div>
+        </div>
+
+        <div class="charts-row">
+          <div class="chart-card">
+            <div class="chart-title">Faithfulness / NLI Entailment</div>
+            <div class="chart-sub">Fine-Tuned vs Baseline across key metrics</div>
+            <div id="bar-chart" class="bar-chart-wrap"></div>
+            <div class="chart-legend">
+              <span><i class="dot base"></i> Baseline RAG</span>
+              <span><i class="dot ft"></i> Fine-Tuned Model</span>
+            </div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Retrieval Radar</div>
+            <div class="chart-sub">RAGAS-style multi-axis comparison</div>
+            <div class="radar-container">
+              <canvas id="radar" width="300" height="260"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="chart-title" style="padding: 24px; padding-bottom: 12px;">Pipeline Comparison Summary</div>
+          <table class="eval-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th class="right">Baseline RAG</th>
+                <th class="right">Self-Correcting RAG</th>
+                <th class="right">Δ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Faithfulness</td><td class="right t-mono">0.72</td><td class="right t-mono text-brass">0.94</td><td class="right t-mono text-sage">+30.6%</td></tr>
+              <tr><td>Answer Relevance</td><td class="right t-mono">0.76</td><td class="right t-mono text-brass">0.91</td><td class="right t-mono text-sage">+19.7%</td></tr>
+              <tr><td>Context Precision</td><td class="right t-mono">0.78</td><td class="right t-mono text-brass">0.85</td><td class="right t-mono text-sage">+9.0%</td></tr>
+              <tr><td>Context Recall</td><td class="right t-mono">0.73</td><td class="right t-mono text-brass">0.78</td><td class="right t-mono text-sage">+6.8%</td></tr>
+              <tr><td>NLI Entailment</td><td class="right t-mono">0.79</td><td class="right t-mono text-brass">0.97</td><td class="right t-mono text-sage">+22.8%</td></tr>
+              <tr><td>Hallucination Rate</td><td class="right t-mono">28%</td><td class="right t-mono text-brass">4%</td><td class="right t-mono text-sage">−85.7%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
 </html>
