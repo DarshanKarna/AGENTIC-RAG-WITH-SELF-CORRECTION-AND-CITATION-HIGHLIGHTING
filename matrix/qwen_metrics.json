@@ -1,0 +1,1904 @@
+[
+    {
+        "model": "qwen3-8b",
+        "step": 10,
+        "type": "train",
+        "loss": 1.974
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 20,
+        "type": "train",
+        "loss": 1.464
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 20,
+        "type": "eval",
+        "loss": 1.557
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 30,
+        "type": "train",
+        "loss": 1.594
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 40,
+        "type": "train",
+        "loss": 1.439
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 40,
+        "type": "eval",
+        "loss": 1.413
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 50,
+        "type": "train",
+        "loss": 1.381
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 60,
+        "type": "train",
+        "loss": 1.302
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 60,
+        "type": "eval",
+        "loss": 1.329
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 70,
+        "type": "train",
+        "loss": 1.25
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 80,
+        "type": "train",
+        "loss": 1.319
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 80,
+        "type": "eval",
+        "loss": 1.275
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 90,
+        "type": "train",
+        "loss": 1.254
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 100,
+        "type": "train",
+        "loss": 1.214
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 100,
+        "type": "eval",
+        "loss": 1.239
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 110,
+        "type": "train",
+        "loss": 1.178
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 120,
+        "type": "train",
+        "loss": 1.248
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 120,
+        "type": "eval",
+        "loss": 1.205
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 130,
+        "type": "train",
+        "loss": 1.178
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 140,
+        "type": "train",
+        "loss": 1.169
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 140,
+        "type": "eval",
+        "loss": 1.182
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 150,
+        "type": "train",
+        "loss": 1.125
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 160,
+        "type": "train",
+        "loss": 1.169
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 160,
+        "type": "eval",
+        "loss": 1.16
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 170,
+        "type": "train",
+        "loss": 1.134
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 180,
+        "type": "train",
+        "loss": 1.11
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 180,
+        "type": "eval",
+        "loss": 1.143
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 190,
+        "type": "train",
+        "loss": 1.041
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 200,
+        "type": "train",
+        "loss": 1.106
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 200,
+        "type": "eval",
+        "loss": 1.127
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 210,
+        "type": "train",
+        "loss": 1.073
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 220,
+        "type": "train",
+        "loss": 1.111
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 220,
+        "type": "eval",
+        "loss": 1.115
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 230,
+        "type": "train",
+        "loss": 1.062
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 240,
+        "type": "train",
+        "loss": 1.101
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 240,
+        "type": "eval",
+        "loss": 1.097
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 250,
+        "type": "train",
+        "loss": 1.096
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 260,
+        "type": "train",
+        "loss": 1.103
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 260,
+        "type": "eval",
+        "loss": 1.085
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 270,
+        "type": "train",
+        "loss": 1.035
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 280,
+        "type": "train",
+        "loss": 1.061
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 280,
+        "type": "eval",
+        "loss": 1.075
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 290,
+        "type": "train",
+        "loss": 1.058
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 300,
+        "type": "train",
+        "loss": 0.9741
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 300,
+        "type": "eval",
+        "loss": 1.064
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 310,
+        "type": "train",
+        "loss": 1.012
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 320,
+        "type": "train",
+        "loss": 1.059
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 320,
+        "type": "eval",
+        "loss": 1.055
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 330,
+        "type": "train",
+        "loss": 1.072
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 340,
+        "type": "train",
+        "loss": 0.9866
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 340,
+        "type": "eval",
+        "loss": 1.047
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 350,
+        "type": "train",
+        "loss": 0.9805
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 360,
+        "type": "train",
+        "loss": 0.9789
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 360,
+        "type": "eval",
+        "loss": 1.042
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 370,
+        "type": "train",
+        "loss": 0.9981
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 380,
+        "type": "train",
+        "loss": 1.058
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 380,
+        "type": "eval",
+        "loss": 1.031
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 390,
+        "type": "train",
+        "loss": 0.9482
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 400,
+        "type": "train",
+        "loss": 0.9963
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 400,
+        "type": "eval",
+        "loss": 1.026
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 410,
+        "type": "train",
+        "loss": 1.034
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 420,
+        "type": "train",
+        "loss": 1.034
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 420,
+        "type": "eval",
+        "loss": 1.018
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 430,
+        "type": "train",
+        "loss": 1.065
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 440,
+        "type": "train",
+        "loss": 1.042
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 440,
+        "type": "eval",
+        "loss": 1.013
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 450,
+        "type": "train",
+        "loss": 0.9585
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 460,
+        "type": "train",
+        "loss": 0.986
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 460,
+        "type": "eval",
+        "loss": 1.004
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 470,
+        "type": "train",
+        "loss": 1.085
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 480,
+        "type": "train",
+        "loss": 0.9671
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 480,
+        "type": "eval",
+        "loss": 0.9992
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 490,
+        "type": "train",
+        "loss": 1.029
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 500,
+        "type": "train",
+        "loss": 0.9031
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 500,
+        "type": "eval",
+        "loss": 0.9938
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 510,
+        "type": "train",
+        "loss": 0.9534
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 520,
+        "type": "train",
+        "loss": 1.019
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 520,
+        "type": "eval",
+        "loss": 0.9879
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 530,
+        "type": "train",
+        "loss": 0.9809
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 540,
+        "type": "train",
+        "loss": 0.9353
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 540,
+        "type": "eval",
+        "loss": 0.9821
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 550,
+        "type": "train",
+        "loss": 0.9884
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 560,
+        "type": "train",
+        "loss": 0.9888
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 560,
+        "type": "eval",
+        "loss": 0.978
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 570,
+        "type": "train",
+        "loss": 0.9489
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 580,
+        "type": "train",
+        "loss": 0.9338
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 580,
+        "type": "eval",
+        "loss": 0.9731
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 590,
+        "type": "train",
+        "loss": 1.084
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 600,
+        "type": "train",
+        "loss": 0.9121
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 600,
+        "type": "eval",
+        "loss": 0.9661
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 610,
+        "type": "train",
+        "loss": 1.005
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 620,
+        "type": "train",
+        "loss": 0.9458
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 620,
+        "type": "eval",
+        "loss": 0.9593
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 630,
+        "type": "train",
+        "loss": 0.9379
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 640,
+        "type": "train",
+        "loss": 0.9447
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 640,
+        "type": "eval",
+        "loss": 0.9525
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 650,
+        "type": "train",
+        "loss": 0.9188
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 660,
+        "type": "train",
+        "loss": 0.8711
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 660,
+        "type": "eval",
+        "loss": 0.9484
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 670,
+        "type": "train",
+        "loss": 0.8707
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 680,
+        "type": "train",
+        "loss": 0.8937
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 680,
+        "type": "eval",
+        "loss": 0.9452
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 690,
+        "type": "train",
+        "loss": 0.9661
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 700,
+        "type": "train",
+        "loss": 0.8921
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 700,
+        "type": "eval",
+        "loss": 0.9452
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 709,
+        "type": "train",
+        "loss": 0.8978
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 719,
+        "type": "train",
+        "loss": 0.8471
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 719,
+        "type": "eval",
+        "loss": 0.9373
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 729,
+        "type": "train",
+        "loss": 0.8083
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 740,
+        "type": "train",
+        "loss": 0.894
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 740,
+        "type": "eval",
+        "loss": 0.9341
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 750,
+        "type": "train",
+        "loss": 0.8218
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 759,
+        "type": "train",
+        "loss": 0.8248
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 759,
+        "type": "eval",
+        "loss": 0.9346
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 769,
+        "type": "train",
+        "loss": 0.8332
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 779,
+        "type": "train",
+        "loss": 0.809
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 779,
+        "type": "eval",
+        "loss": 0.9306
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 790,
+        "type": "train",
+        "loss": 0.8238
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 800,
+        "type": "train",
+        "loss": 0.8697
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 800,
+        "type": "eval",
+        "loss": 0.9271
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 810,
+        "type": "train",
+        "loss": 0.8549
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 819,
+        "type": "train",
+        "loss": 0.7593
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 819,
+        "type": "eval",
+        "loss": 0.9242
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 829,
+        "type": "train",
+        "loss": 0.8869
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 840,
+        "type": "train",
+        "loss": 0.8461
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 840,
+        "type": "eval",
+        "loss": 0.9203
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 850,
+        "type": "train",
+        "loss": 0.7436
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 860,
+        "type": "train",
+        "loss": 0.8327
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 860,
+        "type": "eval",
+        "loss": 0.9168
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 869,
+        "type": "train",
+        "loss": 0.8514
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 879,
+        "type": "train",
+        "loss": 0.8211
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 879,
+        "type": "eval",
+        "loss": 0.9155
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 890,
+        "type": "train",
+        "loss": 0.8236
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 900,
+        "type": "train",
+        "loss": 0.9163
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 900,
+        "type": "eval",
+        "loss": 0.9134
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 910,
+        "type": "train",
+        "loss": 0.8341
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 920,
+        "type": "train",
+        "loss": 0.8157
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 920,
+        "type": "eval",
+        "loss": 0.9071
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 929,
+        "type": "train",
+        "loss": 0.836
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 939,
+        "type": "train",
+        "loss": 0.8219
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 939,
+        "type": "eval",
+        "loss": 0.9064
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 950,
+        "type": "train",
+        "loss": 0.8532
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 960,
+        "type": "train",
+        "loss": 0.8487
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 960,
+        "type": "eval",
+        "loss": 0.9015
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 970,
+        "type": "train",
+        "loss": 0.806
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 979,
+        "type": "train",
+        "loss": 0.7957
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 979,
+        "type": "eval",
+        "loss": 0.9015
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 989,
+        "type": "train",
+        "loss": 0.7769
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1000,
+        "type": "train",
+        "loss": 0.8604
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1000,
+        "type": "eval",
+        "loss": 0.8976
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1010,
+        "type": "train",
+        "loss": 0.7995
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1020,
+        "type": "train",
+        "loss": 0.8542
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1020,
+        "type": "eval",
+        "loss": 0.8956
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1030,
+        "type": "train",
+        "loss": 0.7936
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1039,
+        "type": "train",
+        "loss": 0.758
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1039,
+        "type": "eval",
+        "loss": 0.8932
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1050,
+        "type": "train",
+        "loss": 0.8619
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1060,
+        "type": "train",
+        "loss": 0.8218
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1060,
+        "type": "eval",
+        "loss": 0.8897
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1070,
+        "type": "train",
+        "loss": 0.8746
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1080,
+        "type": "train",
+        "loss": 0.7772
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1080,
+        "type": "eval",
+        "loss": 0.8868
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1089,
+        "type": "train",
+        "loss": 0.8037
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1099,
+        "type": "train",
+        "loss": 0.7896
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1099,
+        "type": "eval",
+        "loss": 0.8838
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1110,
+        "type": "train",
+        "loss": 0.8204
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1120,
+        "type": "train",
+        "loss": 0.8259
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1120,
+        "type": "eval",
+        "loss": 0.8805
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1130,
+        "type": "train",
+        "loss": 0.7985
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1139,
+        "type": "train",
+        "loss": 0.7512
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1139,
+        "type": "eval",
+        "loss": 0.8799
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1149,
+        "type": "train",
+        "loss": 0.8292
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1160,
+        "type": "train",
+        "loss": 0.8148
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1160,
+        "type": "eval",
+        "loss": 0.877
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1170,
+        "type": "train",
+        "loss": 0.8158
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1180,
+        "type": "train",
+        "loss": 0.9167
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1180,
+        "type": "eval",
+        "loss": 0.8734
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1190,
+        "type": "train",
+        "loss": 0.8926
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1199,
+        "type": "train",
+        "loss": 0.817
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1199,
+        "type": "eval",
+        "loss": 0.8719
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1210,
+        "type": "train",
+        "loss": 0.8078
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1220,
+        "type": "train",
+        "loss": 0.7812
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1220,
+        "type": "eval",
+        "loss": 0.8691
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1230,
+        "type": "train",
+        "loss": 0.8091
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1240,
+        "type": "train",
+        "loss": 0.8421
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1240,
+        "type": "eval",
+        "loss": 0.8669
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1249,
+        "type": "train",
+        "loss": 0.8178
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1260,
+        "type": "train",
+        "loss": 0.7927
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1260,
+        "type": "eval",
+        "loss": 0.8655
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1270,
+        "type": "train",
+        "loss": 0.8007
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1280,
+        "type": "train",
+        "loss": 0.804
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1280,
+        "type": "eval",
+        "loss": 0.8632
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1290,
+        "type": "train",
+        "loss": 0.7815
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1300,
+        "type": "train",
+        "loss": 0.7346
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1300,
+        "type": "eval",
+        "loss": 0.8614
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1309,
+        "type": "train",
+        "loss": 0.8251
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1320,
+        "type": "train",
+        "loss": 0.7529
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1320,
+        "type": "eval",
+        "loss": 0.8598
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1330,
+        "type": "train",
+        "loss": 0.8505
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1340,
+        "type": "train",
+        "loss": 0.7833
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1340,
+        "type": "eval",
+        "loss": 0.856
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1350,
+        "type": "train",
+        "loss": 0.7502
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1359,
+        "type": "train",
+        "loss": 0.7776
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1359,
+        "type": "eval",
+        "loss": 0.8543
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1370,
+        "type": "train",
+        "loss": 0.7927
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1380,
+        "type": "train",
+        "loss": 0.7302
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1380,
+        "type": "eval",
+        "loss": 0.8506
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1390,
+        "type": "train",
+        "loss": 0.7739
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1400,
+        "type": "train",
+        "loss": 0.7843
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1400,
+        "type": "eval",
+        "loss": 0.8496
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1410,
+        "type": "train",
+        "loss": 0.7392
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1419,
+        "type": "train",
+        "loss": 0.6797
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1419,
+        "type": "eval",
+        "loss": 0.8593
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1429,
+        "type": "train",
+        "loss": 0.6372
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1440,
+        "type": "train",
+        "loss": 0.6981
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1440,
+        "type": "eval",
+        "loss": 0.8619
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1450,
+        "type": "train",
+        "loss": 0.7461
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1460,
+        "type": "train",
+        "loss": 0.6691
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1460,
+        "type": "eval",
+        "loss": 0.8558
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1469,
+        "type": "train",
+        "loss": 0.6489
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1479,
+        "type": "train",
+        "loss": 0.6654
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1479,
+        "type": "eval",
+        "loss": 0.8596
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1490,
+        "type": "train",
+        "loss": 0.704
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1500,
+        "type": "train",
+        "loss": 0.679
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1500,
+        "type": "eval",
+        "loss": 0.8564
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1510,
+        "type": "train",
+        "loss": 0.6666
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1519,
+        "type": "train",
+        "loss": 0.6592
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1519,
+        "type": "eval",
+        "loss": 0.8539
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1529,
+        "type": "train",
+        "loss": 0.6841
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1539,
+        "type": "train",
+        "loss": 0.6387
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1539,
+        "type": "eval",
+        "loss": 0.8536
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1550,
+        "type": "train",
+        "loss": 0.6674
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1560,
+        "type": "train",
+        "loss": 0.6491
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1560,
+        "type": "eval",
+        "loss": 0.8544
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1570,
+        "type": "train",
+        "loss": 0.6885
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1579,
+        "type": "train",
+        "loss": 0.7752
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1579,
+        "type": "eval",
+        "loss": 0.8473
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1589,
+        "type": "train",
+        "loss": 0.6337
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1600,
+        "type": "train",
+        "loss": 0.6964
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1600,
+        "type": "eval",
+        "loss": 0.8449
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1610,
+        "type": "train",
+        "loss": 0.7486
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1620,
+        "type": "train",
+        "loss": 0.6396
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1620,
+        "type": "eval",
+        "loss": 0.8493
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1629,
+        "type": "train",
+        "loss": 0.6825
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1639,
+        "type": "train",
+        "loss": 0.6455
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1639,
+        "type": "eval",
+        "loss": 0.8454
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1650,
+        "type": "train",
+        "loss": 0.7137
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1660,
+        "type": "train",
+        "loss": 0.6617
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1660,
+        "type": "eval",
+        "loss": 0.8466
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1670,
+        "type": "train",
+        "loss": 0.6296
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1680,
+        "type": "train",
+        "loss": 0.6426
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1680,
+        "type": "eval",
+        "loss": 0.8455
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1689,
+        "type": "train",
+        "loss": 0.6814
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1699,
+        "type": "train",
+        "loss": 0.7026
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1699,
+        "type": "eval",
+        "loss": 0.8406
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1710,
+        "type": "train",
+        "loss": 0.682
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1720,
+        "type": "train",
+        "loss": 0.6913
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1720,
+        "type": "eval",
+        "loss": 0.8409
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1730,
+        "type": "train",
+        "loss": 0.637
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1739,
+        "type": "train",
+        "loss": 0.6932
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1739,
+        "type": "eval",
+        "loss": 0.8398
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1749,
+        "type": "train",
+        "loss": 0.6955
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1760,
+        "type": "train",
+        "loss": 0.6469
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1760,
+        "type": "eval",
+        "loss": 0.8408
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1770,
+        "type": "train",
+        "loss": 0.6621
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1780,
+        "type": "train",
+        "loss": 0.689
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1780,
+        "type": "eval",
+        "loss": 0.8363
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1789,
+        "type": "train",
+        "loss": 0.6705
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1799,
+        "type": "train",
+        "loss": 0.6899
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1799,
+        "type": "eval",
+        "loss": 0.8391
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1810,
+        "type": "train",
+        "loss": 0.692
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1820,
+        "type": "train",
+        "loss": 0.671
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1820,
+        "type": "eval",
+        "loss": 0.8384
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1830,
+        "type": "train",
+        "loss": 0.6809
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1840,
+        "type": "train",
+        "loss": 0.6282
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1840,
+        "type": "eval",
+        "loss": 0.8372
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1849,
+        "type": "train",
+        "loss": 0.6912
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1860,
+        "type": "train",
+        "loss": 0.6483
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1860,
+        "type": "eval",
+        "loss": 0.8358
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1870,
+        "type": "train",
+        "loss": 0.6918
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1880,
+        "type": "train",
+        "loss": 0.6589
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1880,
+        "type": "eval",
+        "loss": 0.8337
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1890,
+        "type": "train",
+        "loss": 0.6938
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1899,
+        "type": "train",
+        "loss": 0.6886
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1899,
+        "type": "eval",
+        "loss": 0.8336
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1909,
+        "type": "train",
+        "loss": 0.6224
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1920,
+        "type": "train",
+        "loss": 0.6254
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1920,
+        "type": "eval",
+        "loss": 0.8353
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1930,
+        "type": "train",
+        "loss": 0.6306
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1940,
+        "type": "train",
+        "loss": 0.6829
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1940,
+        "type": "eval",
+        "loss": 0.834
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1950,
+        "type": "train",
+        "loss": 0.6801
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1959,
+        "type": "train",
+        "loss": 0.663
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1959,
+        "type": "eval",
+        "loss": 0.8309
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1970,
+        "type": "train",
+        "loss": 0.6768
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1980,
+        "type": "train",
+        "loss": 0.6904
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1980,
+        "type": "eval",
+        "loss": 0.8296
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 1990,
+        "type": "train",
+        "loss": 0.6534
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2000,
+        "type": "train",
+        "loss": 0.6381
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2000,
+        "type": "eval",
+        "loss": 0.8322
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2009,
+        "type": "train",
+        "loss": 0.6885
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2020,
+        "type": "train",
+        "loss": 0.6281
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2020,
+        "type": "eval",
+        "loss": 0.8289
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2030,
+        "type": "train",
+        "loss": 0.6808
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2040,
+        "type": "train",
+        "loss": 0.7134
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2040,
+        "type": "eval",
+        "loss": 0.8291
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2050,
+        "type": "train",
+        "loss": 0.7013
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2060,
+        "type": "train",
+        "loss": 0.7922
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2060,
+        "type": "eval",
+        "loss": 0.8285
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2070,
+        "type": "train",
+        "loss": 0.6251
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2080,
+        "type": "train",
+        "loss": 0.743
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2080,
+        "type": "eval",
+        "loss": 0.8284
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2090,
+        "type": "train",
+        "loss": 0.6657
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2100,
+        "type": "train",
+        "loss": 0.7357
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2100,
+        "type": "eval",
+        "loss": 0.8283
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2110,
+        "type": "train",
+        "loss": 0.673
+    },
+    {
+        "model": "qwen3-8b",
+        "step": 2115,
+        "type": "eval",
+        "loss": 0.8283
+    }
+]

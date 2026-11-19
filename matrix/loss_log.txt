@@ -1,0 +1,5 @@
+{'loss': '0.7776', 'grad_norm': '0.5168', 'learning_rate': '7.166e-05', 'epoch': '1.929'}
+{'loss': '0.7927', 'grad_norm': '0.5865', 'learning_rate': '7.071e-05', 'epoch': '1.944'}
+{'loss': '0.7302', 'grad_norm': '0.5111', 'learning_rate': '6.976e-05', 'epoch': '1.958'}
+{'loss': '0.7739', 'grad_norm': '0.5272', 'learning_rate': '6.882e-05', 'epoch': '1.972'}
+{'loss': '0.7843', 'grad_norm': '0.6658', 'learning_rate': '6.787e-05', 'epoch': '1.986'}

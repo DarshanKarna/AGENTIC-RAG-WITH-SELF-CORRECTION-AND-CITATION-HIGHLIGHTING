@@ -1,0 +1,1334 @@
+[
+    {
+        "model": "gemma4:e2b",
+        "step": 10,
+        "type": "train",
+        "loss": 16.4112060546875
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 20,
+        "type": "train",
+        "loss": 16.190892028808594
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 30,
+        "type": "train",
+        "loss": 16.266189575195312
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 40,
+        "type": "train",
+        "loss": 16.17870178222656
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 50,
+        "type": "train",
+        "loss": 15.830110168457031
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 60,
+        "type": "train",
+        "loss": 15.173863220214844
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 70,
+        "type": "train",
+        "loss": 15.224058532714844
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 80,
+        "type": "train",
+        "loss": 14.203276062011719
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 90,
+        "type": "train",
+        "loss": 13.962545776367188
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 100,
+        "type": "train",
+        "loss": 13.603172302246094
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 110,
+        "type": "train",
+        "loss": 13.11896209716797
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 120,
+        "type": "train",
+        "loss": 12.806149291992188
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 130,
+        "type": "train",
+        "loss": 11.860533142089844
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 140,
+        "type": "train",
+        "loss": 11.923382568359376
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 150,
+        "type": "train",
+        "loss": 11.43158187866211
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 160,
+        "type": "train",
+        "loss": 11.076171112060546
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 170,
+        "type": "train",
+        "loss": 10.941457366943359
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 180,
+        "type": "train",
+        "loss": 10.66339340209961
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 190,
+        "type": "train",
+        "loss": 10.52471923828125
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 200,
+        "type": "train",
+        "loss": 10.141631317138671
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 200,
+        "type": "eval",
+        "loss": 10.073234558105469
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 210,
+        "type": "train",
+        "loss": 10.019849395751953
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 220,
+        "type": "train",
+        "loss": 9.837574005126953
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 230,
+        "type": "train",
+        "loss": 9.509500885009766
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 240,
+        "type": "train",
+        "loss": 9.491224670410157
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 250,
+        "type": "train",
+        "loss": 9.234477233886718
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 260,
+        "type": "train",
+        "loss": 8.791246032714843
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 270,
+        "type": "train",
+        "loss": 8.60640640258789
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 280,
+        "type": "train",
+        "loss": 8.447959899902344
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 290,
+        "type": "train",
+        "loss": 8.252157592773438
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 300,
+        "type": "train",
+        "loss": 8.134521484375
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 310,
+        "type": "train",
+        "loss": 8.012306213378906
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 320,
+        "type": "train",
+        "loss": 7.871778106689453
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 330,
+        "type": "train",
+        "loss": 7.876793670654297
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 340,
+        "type": "train",
+        "loss": 7.82855224609375
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 350,
+        "type": "train",
+        "loss": 7.4860679626464846
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 360,
+        "type": "train",
+        "loss": 7.546234130859375
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 370,
+        "type": "train",
+        "loss": 7.4336296081542965
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 380,
+        "type": "train",
+        "loss": 7.65570068359375
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 390,
+        "type": "train",
+        "loss": 7.120378112792968
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 400,
+        "type": "train",
+        "loss": 7.344805145263672
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 400,
+        "type": "eval",
+        "loss": 7.271867752075195
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 410,
+        "type": "train",
+        "loss": 7.407679748535156
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 420,
+        "type": "train",
+        "loss": 7.251497650146485
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 430,
+        "type": "train",
+        "loss": 7.261280059814453
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 440,
+        "type": "train",
+        "loss": 7.14088134765625
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 450,
+        "type": "train",
+        "loss": 7.008755493164062
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 460,
+        "type": "train",
+        "loss": 7.145745086669922
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 470,
+        "type": "train",
+        "loss": 7.124901580810547
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 480,
+        "type": "train",
+        "loss": 6.857035827636719
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 490,
+        "type": "train",
+        "loss": 7.008705139160156
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 500,
+        "type": "train",
+        "loss": 6.72882080078125
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 510,
+        "type": "train",
+        "loss": 6.7307792663574215
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 520,
+        "type": "train",
+        "loss": 6.827789306640625
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 530,
+        "type": "train",
+        "loss": 6.85372314453125
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 540,
+        "type": "train",
+        "loss": 6.7633201599121096
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 550,
+        "type": "train",
+        "loss": 6.858114624023438
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 560,
+        "type": "train",
+        "loss": 6.692089080810547
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 570,
+        "type": "train",
+        "loss": 6.643399047851562
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 580,
+        "type": "train",
+        "loss": 6.641547393798828
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 590,
+        "type": "train",
+        "loss": 6.882345581054688
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 600,
+        "type": "train",
+        "loss": 6.662593078613281
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 600,
+        "type": "eval",
+        "loss": 6.582568645477295
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 610,
+        "type": "train",
+        "loss": 6.6832328796386715
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 620,
+        "type": "train",
+        "loss": 6.574143981933593
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 630,
+        "type": "train",
+        "loss": 6.569374847412109
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 640,
+        "type": "train",
+        "loss": 6.547543334960937
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 650,
+        "type": "train",
+        "loss": 6.478791046142578
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 660,
+        "type": "train",
+        "loss": 6.358105087280274
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 670,
+        "type": "train",
+        "loss": 6.420868682861328
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 680,
+        "type": "train",
+        "loss": 6.345120239257812
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 690,
+        "type": "train",
+        "loss": 6.493807220458985
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 700,
+        "type": "train",
+        "loss": 6.2961071014404295
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 710,
+        "type": "train",
+        "loss": 6.375253677368164
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 720,
+        "type": "train",
+        "loss": 6.39881591796875
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 730,
+        "type": "train",
+        "loss": 6.407785797119141
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 740,
+        "type": "train",
+        "loss": 6.383594131469726
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 750,
+        "type": "train",
+        "loss": 6.1427967071533205
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 760,
+        "type": "train",
+        "loss": 6.198056030273437
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 770,
+        "type": "train",
+        "loss": 6.244139099121094
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 780,
+        "type": "train",
+        "loss": 6.281414794921875
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 790,
+        "type": "train",
+        "loss": 6.242137908935547
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 800,
+        "type": "train",
+        "loss": 6.348701095581054
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 800,
+        "type": "eval",
+        "loss": 6.270105361938477
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 810,
+        "type": "train",
+        "loss": 6.506673431396484
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 820,
+        "type": "train",
+        "loss": 6.175936508178711
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 830,
+        "type": "train",
+        "loss": 6.3257392883300785
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 840,
+        "type": "train",
+        "loss": 6.283413314819336
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 850,
+        "type": "train",
+        "loss": 5.952352523803711
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 860,
+        "type": "train",
+        "loss": 6.259602737426758
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 870,
+        "type": "train",
+        "loss": 6.205759811401367
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 880,
+        "type": "train",
+        "loss": 6.19023551940918
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 890,
+        "type": "train",
+        "loss": 6.200689315795898
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 900,
+        "type": "train",
+        "loss": 6.221039581298828
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 910,
+        "type": "train",
+        "loss": 6.174340438842774
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 920,
+        "type": "train",
+        "loss": 6.012164306640625
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 930,
+        "type": "train",
+        "loss": 6.181586456298828
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 940,
+        "type": "train",
+        "loss": 6.149055862426758
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 950,
+        "type": "train",
+        "loss": 6.098978042602539
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 960,
+        "type": "train",
+        "loss": 6.103927993774414
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 970,
+        "type": "train",
+        "loss": 6.009948348999023
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 980,
+        "type": "train",
+        "loss": 5.933329391479492
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 990,
+        "type": "train",
+        "loss": 6.08873176574707
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1000,
+        "type": "train",
+        "loss": 6.257098388671875
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1000,
+        "type": "eval",
+        "loss": 6.074814796447754
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1010,
+        "type": "train",
+        "loss": 6.188459396362305
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1020,
+        "type": "train",
+        "loss": 6.1145366668701175
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1030,
+        "type": "train",
+        "loss": 5.984425735473633
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1040,
+        "type": "train",
+        "loss": 5.9147178649902346
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1050,
+        "type": "train",
+        "loss": 6.072611236572266
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1060,
+        "type": "train",
+        "loss": 6.237051010131836
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1070,
+        "type": "train",
+        "loss": 6.149173355102539
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1080,
+        "type": "train",
+        "loss": 5.941927719116211
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1090,
+        "type": "train",
+        "loss": 6.149864196777344
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1100,
+        "type": "train",
+        "loss": 5.895951843261718
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1110,
+        "type": "train",
+        "loss": 6.007358551025391
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1120,
+        "type": "train",
+        "loss": 6.068065643310547
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1130,
+        "type": "train",
+        "loss": 5.947532653808594
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1140,
+        "type": "train",
+        "loss": 6.010863876342773
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1150,
+        "type": "train",
+        "loss": 5.963195037841797
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1160,
+        "type": "train",
+        "loss": 6.084307098388672
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1170,
+        "type": "train",
+        "loss": 6.011776351928711
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1180,
+        "type": "train",
+        "loss": 6.112446975708008
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1190,
+        "type": "train",
+        "loss": 6.061468124389648
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1200,
+        "type": "train",
+        "loss": 6.090145111083984
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1200,
+        "type": "eval",
+        "loss": 5.945505619049072
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1210,
+        "type": "train",
+        "loss": 5.961284637451172
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1220,
+        "type": "train",
+        "loss": 5.983972549438477
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1230,
+        "type": "train",
+        "loss": 5.930627822875977
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1240,
+        "type": "train",
+        "loss": 5.939056777954102
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1250,
+        "type": "train",
+        "loss": 5.911449432373047
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1260,
+        "type": "train",
+        "loss": 5.9592243194580075
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1270,
+        "type": "train",
+        "loss": 5.833353042602539
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1280,
+        "type": "train",
+        "loss": 5.90582046508789
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1290,
+        "type": "train",
+        "loss": 5.9401897430419925
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1300,
+        "type": "train",
+        "loss": 6.025116348266602
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1310,
+        "type": "train",
+        "loss": 5.857472610473633
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1320,
+        "type": "train",
+        "loss": 5.895002746582032
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1330,
+        "type": "train",
+        "loss": 5.942552185058593
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1340,
+        "type": "train",
+        "loss": 5.981710052490234
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1350,
+        "type": "train",
+        "loss": 5.804394149780274
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1360,
+        "type": "train",
+        "loss": 5.802896881103516
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1370,
+        "type": "train",
+        "loss": 5.919891738891602
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1380,
+        "type": "train",
+        "loss": 5.6545154571533205
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1390,
+        "type": "train",
+        "loss": 5.935434722900391
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1400,
+        "type": "train",
+        "loss": 5.948273086547852
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1400,
+        "type": "eval",
+        "loss": 5.859618663787842
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1410,
+        "type": "train",
+        "loss": 5.805077362060547
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1420,
+        "type": "train",
+        "loss": 5.7764228820800785
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1430,
+        "type": "train",
+        "loss": 5.876094818115234
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1440,
+        "type": "train",
+        "loss": 6.05306396484375
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1450,
+        "type": "train",
+        "loss": 5.824224853515625
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1460,
+        "type": "train",
+        "loss": 5.777009963989258
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1470,
+        "type": "train",
+        "loss": 5.86414794921875
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1480,
+        "type": "train",
+        "loss": 5.8230937957763675
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1490,
+        "type": "train",
+        "loss": 5.9622337341308596
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1500,
+        "type": "train",
+        "loss": 5.7689861297607425
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1510,
+        "type": "train",
+        "loss": 5.941641616821289
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1520,
+        "type": "train",
+        "loss": 5.6515052795410154
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1530,
+        "type": "train",
+        "loss": 5.9126335144042965
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1540,
+        "type": "train",
+        "loss": 5.375062561035156
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1550,
+        "type": "train",
+        "loss": 5.738208770751953
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1560,
+        "type": "train",
+        "loss": 5.788040542602539
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1570,
+        "type": "train",
+        "loss": 5.776612854003906
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1580,
+        "type": "train",
+        "loss": 5.822637557983398
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1590,
+        "type": "train",
+        "loss": 5.764359664916992
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1600,
+        "type": "train",
+        "loss": 5.872111892700195
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1600,
+        "type": "eval",
+        "loss": 5.801494598388672
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1610,
+        "type": "train",
+        "loss": 5.859313201904297
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1620,
+        "type": "train",
+        "loss": 5.853177642822265
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1630,
+        "type": "train",
+        "loss": 5.80761833190918
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1640,
+        "type": "train",
+        "loss": 5.804711151123047
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1650,
+        "type": "train",
+        "loss": 5.88670768737793
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1660,
+        "type": "train",
+        "loss": 5.8130542755126955
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1670,
+        "type": "train",
+        "loss": 5.635526657104492
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1680,
+        "type": "train",
+        "loss": 5.777012634277344
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1690,
+        "type": "train",
+        "loss": 5.7873382568359375
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1700,
+        "type": "train",
+        "loss": 5.827603912353515
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1710,
+        "type": "train",
+        "loss": 5.942079544067383
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1720,
+        "type": "train",
+        "loss": 5.675659561157227
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1730,
+        "type": "train",
+        "loss": 5.816171264648437
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1740,
+        "type": "train",
+        "loss": 5.803567504882812
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1750,
+        "type": "train",
+        "loss": 5.812543106079102
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1760,
+        "type": "train",
+        "loss": 5.749492645263672
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1770,
+        "type": "train",
+        "loss": 5.777118301391601
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1780,
+        "type": "train",
+        "loss": 5.810631942749024
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1790,
+        "type": "train",
+        "loss": 5.720591354370117
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1800,
+        "type": "train",
+        "loss": 5.751348876953125
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1800,
+        "type": "eval",
+        "loss": 5.7649922370910645
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1810,
+        "type": "train",
+        "loss": 5.9249420166015625
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1820,
+        "type": "train",
+        "loss": 5.633996200561524
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1830,
+        "type": "train",
+        "loss": 5.712825775146484
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1840,
+        "type": "train",
+        "loss": 5.89854850769043
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1850,
+        "type": "train",
+        "loss": 5.812222290039062
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1860,
+        "type": "train",
+        "loss": 5.629645919799804
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1870,
+        "type": "train",
+        "loss": 5.733182907104492
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1880,
+        "type": "train",
+        "loss": 5.818386840820312
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1890,
+        "type": "train",
+        "loss": 5.829386901855469
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1900,
+        "type": "train",
+        "loss": 5.840185165405273
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1910,
+        "type": "train",
+        "loss": 5.645248794555664
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1920,
+        "type": "train",
+        "loss": 5.793476486206055
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1930,
+        "type": "train",
+        "loss": 5.637712097167968
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1940,
+        "type": "train",
+        "loss": 5.918597412109375
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1950,
+        "type": "train",
+        "loss": 5.682696151733398
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1960,
+        "type": "train",
+        "loss": 5.615329360961914
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1970,
+        "type": "train",
+        "loss": 5.848086929321289
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1980,
+        "type": "train",
+        "loss": 5.642259979248047
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 1990,
+        "type": "train",
+        "loss": 5.619581985473633
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2000,
+        "type": "train",
+        "loss": 5.802661895751953
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2000,
+        "type": "eval",
+        "loss": 5.746708393096924
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2010,
+        "type": "train",
+        "loss": 5.637786102294922
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2020,
+        "type": "train",
+        "loss": 5.563706970214843
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2030,
+        "type": "train",
+        "loss": 5.806772613525391
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2040,
+        "type": "train",
+        "loss": 5.981028747558594
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2050,
+        "type": "train",
+        "loss": 5.8076526641845705
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2060,
+        "type": "train",
+        "loss": 5.866047668457031
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2070,
+        "type": "train",
+        "loss": 5.724581909179688
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2080,
+        "type": "train",
+        "loss": 5.937503051757813
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2090,
+        "type": "train",
+        "loss": 5.882116317749023
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2100,
+        "type": "train",
+        "loss": 5.899564361572265
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2110,
+        "type": "train",
+        "loss": 5.825662994384766
+    },
+    {
+        "model": "gemma4:e2b",
+        "step": 2115,
+        "type": "eval",
+        "loss": 5.743484020233154
+    }
+]
