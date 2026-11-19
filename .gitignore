@@ -39,3 +39,26 @@ innoextract.zip
 innoextract_bin/
 tesseract_standalone/
 tesseract_local/
+tesseract_portable/
+
+# Large model/training artifacts
+unsloth_compiled_cache/
+gemma/unsloth_compiled_cache/
+gemma/outputs_full/
+gemma/outputs_pilot/
+gemma/gemma2_legal_gguf/
+gemma/*.gguf
+outputs_pilot/
+_archive/adapter_weights/*.safetensors
+legacy_data/
+
+# Node
+node_modules/
+frontend/dist/
+ui/
+
+# Git ops helper (local only)
+git_ops.py
+git_check.bat
+git_ops_log.txt
+git_info.txt
