@@ -1,0 +1,9 @@
+FROM gemma4:e2b
+TEMPLATE """{{ if .System }}<start_of_turn>system
+{{ .System }}<end_of_turn>
+{{ end }}{{ if .Prompt }}<start_of_turn>user
+{{ .Prompt }}<end_of_turn>
+{{ end }}<start_of_turn>model
+"""
+PARAMETER stop "<start_of_turn>"
+PARAMETER stop "<end_of_turn>"

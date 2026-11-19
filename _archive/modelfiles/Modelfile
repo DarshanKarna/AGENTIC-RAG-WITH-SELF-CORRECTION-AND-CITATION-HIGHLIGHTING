@@ -1,0 +1,2 @@
+FROM gemma4:e2b
+ADAPTER adapter_model.safetensors

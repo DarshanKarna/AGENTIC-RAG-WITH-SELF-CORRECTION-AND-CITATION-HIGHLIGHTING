@@ -1,0 +1,55 @@
+Total Unknown: 35
+
+Unknown Example 1:
+{
+  "instruction": "What are the main objectives of the provided text chunk?",
+  "input": "� य अनुसधधान तथा सो कामनको रातग आिश्मक प्रहयी ऩरयचारन तथा प्रदेशस्तयभा सभेत प्रहयी व्मिस्थाऩन रगामतका विषमभा आिश्मक आदेश तनदेशन ददने, (ऩ) नेऩारबय यहेका सुयऺा तनकाम रगामत अधम तनकामहरूसॉग आिश्मकता अनुसाय सभधिम गयी नेऩार सयकायको नीतत तनदेशनको कामानधिमन गने, (ऩ) नेऩार प्रहयी सेिाको प्रबािकारयता अतबिृवद्धको रातग अध्ममन अनुसधधान गने गयाउने, (प) भधरारमको प्रत्मामोन्जत अतधकाय अधतगनत, प्रहयी भहातनयीऺकरे सम्फन्धधत तनकामहरूसॉग सभधिम गयी नेऩार प्रहयीराई सॊमुक्त यािसॊघ िा अ",
+  "output": "The main objectives of the text chunk include conducting research and analysis on the implementation of the constitution and laws, ensuring the enforcement of constitutional and legal provisions, providing guidance on the implementation of laws and regulations, enhancing the authority of the national police, and ensuring the proper functioning of the national police force.",
+  "language": "en",
+  "source_act": "parliament_bill_act_विधेमकभा_प्राप्त_सॊशोधन_प्रस्तािहरु_प्रतततनतध_सबा_तनमभािरी_२०७९_को_तनमभ_११४_सॉग_सम्फन्धधत_विधेमकको_न_2",
+  "section": 67,
+  "doc_type": "legislative_bill",
+  "chunk_index": 358,
+  "nli_score": 0.8712925910949707
+}
+
+Unknown Example 2:
+{
+  "instruction": "कुन दफाको अन्तर्गत तामा-जस्ता आधारभूत मिश्रधातु (पितल) को वस्तुको विवरण दिइएको छ?",
+  "input": "�ो: । ७४०८.११.०० --अधिकतम तिर्यक्च्छेदीय आयाम (क्रस सेक्सनल डाइमेन्सन) ६ मि.मि. भन्दा बढी भएका ५ ५ । ७४०८.१९.०० --अन्य ५ ५ । -तामाका मिश्रधातुको: । शीर्षक उपशीर्षक वस्तुको विवरण पैठारी महसुल दरसार्कमुलुकबाट अन्यमुलुकबाट । १ २ ३ ४ ५ । ७४.०९ ७४०८.२१.०० --तामा-जस्ता आधारभूत मिश्रधातु (पितल) को ५ ५ । ७४०८.२२.०० --तामा-निकेल आधारभूत मिश्रधातु (क्युप्रो-निकेल) को वा तामा-निकेल-जस्ता आधारभूत मिश्रधातु (निकेल-सिल्भर) को ५ ५ । ७४०८.२९.०० --अन",
+  "output": "७४०८।२१।०० दफाको अन्तर्गत तामा-जस्ता आधारभूत मिश्रधातु (पितल) को वस्तुको विवरण दिइएको छ।",
+  "language": "ne",
+  "source_act": "provisional_tax_collection_act_1955_ne",
+  "section": 149,
+  "doc_type": "statute",
+  "chunk_index": 1924,
+  "nli_score": 0.025388065725564957
+}
+
+Unknown Example 3:
+{
+  "instruction": "कुनै सरकारी कार्यालय वा सार्वजनिक वा संगठित संस्थाको पद वा ओहदामा बहाल रही त्यस्तो पद वा ओहदाको दुरुपयोग गरी कसूर गर्ने कसूरदारलाई के सजाय दिइने छ?",
+  "input": "�द सजाय, । (ङ) कुनै सरकारी कार्यालय वा सार्वजनिक वा संगठित संस्थाको पद वा ओहदामा बहाल रही त्यस्तो पद वा ओहदाको दुरुपयोग गरी कसूर गर्ने कसूरदारलाई त्यस्तो कसूरमा हुने सजायको डेढी सजाय । १६. बालबालिकालाई सजाय गर्दा विचार गर्नु पर्ने कुराहरु : (१) बालबालिकालाई सजाय गर्दा देहायका कुराहरुलाई समेत विचार गर्नु पर्नेछ:- । (क) निजको सर्वोत्तम हित, । (ख) कसूरको गम्भीरता र दोषको मात्रा, । (ग) निजको व्यक्तिगत परिस्थिति, । स्पष्टीकरणः यस खण्डको प्रयोजनका लागि “व्यक्तिगत परिस्थिति” भन्नाले बालबालिकाको उम",
+  "output": "यस्तो कसूरमा हुने सजायको निर्धारण गरिनेछ।",
+  "language": "ne",
+  "source_act": "sentencing_and_execution_of_criminal_offenses_act_2017_ne",
+  "section": 3,
+  "doc_type": "statute",
+  "chunk_index": 25,
+  "nli_score": 0.10254738479852676
+}
+
+Total Statute Rows: 1796
+
+--- Refusal Downsampling Options ---
+Current Grounded: 5305
+Current Refusal: 3249 (38.0%)
+Current Total (Grounded+Refusal): 8554
+
+Option A: 15% Refusals
+  Keep Refusals: 936
+  New Total Size: 6241
+
+Option B: 20% Refusals
+  Keep Refusals: 1326
+  New Total Size: 6631

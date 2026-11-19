@@ -1,0 +1,33 @@
+Total rows failed NLI check (<0.85): 14
+New total rows in dataset: 8575
+
+=== Final Composition ===
+By doc_type:
+  legislative_bill: 5746
+  statute: 1782
+  case_law: 564
+  fiscal_policy: 205
+  regulatory_directive: 197
+  circular: 71
+  annual_report: 10
+
+By language:
+  en: 7306
+  ne: 1269
+
+By example_type:
+  rag_grounded: 5326
+  refusal: 3249
+
+--- Refusal Downsampling Options ---
+Current Grounded: 5326
+Current Refusal: 3249 (37.9%)
+Current Total: 8575
+
+Option A: 15% Refusals
+  Keep Refusals: 939
+  New Total Size: 6265
+
+Option B: 20% Refusals
+  Keep Refusals: 1331
+  New Total Size: 6657

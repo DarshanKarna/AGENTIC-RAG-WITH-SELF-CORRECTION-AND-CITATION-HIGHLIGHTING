@@ -1,0 +1,27 @@
+Train size: 5638
+Val size: 627
+
+Train doc_types:
+doc_type
+legislative_bill        4360
+statute                  467
+case_law                 410
+fiscal_policy            169
+regulatory_directive     167
+circular                  56
+annual_report              9
+
+Val doc_types:
+doc_type
+legislative_bill        485
+statute                  52
+case_law                 45
+fiscal_policy            19
+regulatory_directive     19
+circular                  6
+annual_report             1
+
+Missing in Train: set()
+Missing in Val: set()
+All classes present in both splits.
+Downsampling successfully applied to finaldata.jsonl.

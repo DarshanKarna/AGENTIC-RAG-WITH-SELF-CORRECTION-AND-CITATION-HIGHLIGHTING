@@ -1,0 +1,47 @@
+=== Stratify Filter Drops ===
+Total rows dropped by stratify filter: 0
+Dropped combinations:
+Series([], )
+
+Small Categories Remaining Count (should not be 0):
+annual_report: 10 rows remaining after stratify filter
+circular: 71 rows remaining after stratify filter
+fiscal_policy: 205 rows remaining after stratify filter
+
+=== Dataset Composition Breakdown (8,870 rows) ===
+By doc_type:
+doc_type
+legislative_bill        5746
+statute                 1796
+case_law                 564
+index                    279
+fiscal_policy            205
+regulatory_directive     197
+circular                  71
+annual_report             10
+log                        2
+
+By language:
+language
+en    7587
+ne    1283
+
+By example_type:
+example_type
+rag_grounded    5572
+refusal         3262
+
+=== Flattened Rows & Instruction Corruption ===
+Instruction field dict-corruptions in original file: 0
+Instruction field dict-corruptions in sanitized file: 0
+
+Examples of the 7 flattened rows (Instruction and Output):
+Instruction: "कृपया नेपाली कानूनी प्रश्नोत्तर (QA) जोडीलाई जाँच गर्नुहोस्। व्याकरण, टाइपोहरू सुधार गर्नुहोस्, र ह...
+Output: 'प्रदान गरिएको सन्दर्भमा यो प्रश्नको जवाफ दिनका लागि जानकारी छैन। कृपया सम्बन्धित दस्तावेजको सन्दर्भ...
+----------------------------------------
+Instruction: "कृपया नेपाली कानूनी प्रश्नोत्तर (QA) जोडीलाई सम्पादन गर्नुहोस्। व्याकरण, टाइपोहरू सुधार गर्नुहोस्, ...
+Output: 'प्रदान गरिएको सन्दर्भमा यो प्रश्नको जवाफ दिनका लागि जानकारी उपलब्ध छैन। कृपया सम्बन्धित दस्तावेजको ...
+----------------------------------------
+Instruction: "कृपया नेपाली कानूनी प्रश्नोत्तर (QA) जोडीलाई सम्पादन गर्नुहोस्। व्याकरण, टाइपोहरू सुधार गर्नुहोस्, ...
+Output: 'प्रदान गरिएको सन्दर्भमा प्रश्नको जवाफ दिनका लागि जानकारी छैन।'...
+----------------------------------------

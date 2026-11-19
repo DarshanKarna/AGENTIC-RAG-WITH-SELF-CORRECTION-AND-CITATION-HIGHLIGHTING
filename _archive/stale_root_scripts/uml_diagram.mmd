@@ -1,0 +1,48 @@
+flowchart TD
+    classDef frontend fill:#ffffff,stroke:#1C3144,stroke-width:2px,color:#1C3144
+    classDef backend fill:#1C3144,stroke:#1C3144,stroke-width:2px,color:#ffffff
+    classDef database fill:#3F88C5,stroke:#1C3144,stroke-width:2px,color:#ffffff
+    classDef model fill:#006466,stroke:#1C3144,stroke-width:2px,color:#ffffff
+    classDef process fill:#f8f9fa,stroke:#adb5bd,stroke-width:1px,color:#212529
+    classDef decision fill:#fff3cd,stroke:#ffecb5,stroke-width:1px,color:#856404
+    classDef final fill:#d4edda,stroke:#c3e6cb,stroke-width:2px,color:#155724
+
+    %% Entities
+    Client["Frontend Web UI (Vanilla JS)"]:::frontend
+    API["FastAPI Backend (/api.py)"]:::backend
+    Chroma[("ChromaDB Vector Store")]:::database
+    Ollama(["Ollama Engine (Qwen-Legal)"]):::model
+    NLI(["mDeBERTa-v3 NLI Critic"]):::model
+    
+    %% Flow
+    Client -- "1. Submits User Query" --> API
+    
+    subgraph "LangGraph Agentic Pipeline (self_correcting_rag.py)"
+        direction TB
+        Retrieve["Embed Query & Retrieve Context<br/>(BAAI/bge-m3)"]:::process
+        CheckRel{"Relevance<br/>Check?"}:::decision
+        Rewrite["Rewrite Query"]:::process
+        Generate["Draft Answer"]:::process
+        Critic{"NLI Verification<br/>(Hallucination Check)"}:::decision
+        Feedback["Generate Feedback & Correction"]:::process
+        Final["Synthesize Final Answer & Citations"]:::final
+        
+        Retrieve --> CheckRel
+        CheckRel -- "Irrelevant" --> Rewrite
+        Rewrite --> Retrieve
+        CheckRel -- "Relevant" --> Generate
+        Generate --> Critic
+        Critic -- "Hallucinations Detected" --> Feedback
+        Feedback --> Generate
+        Critic -- "100% Verified" --> Final
+    end
+    
+    API -- "2. Initiates State Graph" --> Retrieve
+    Final -- "3. Returns JSON Response" --> API
+    API -- "4. Displays Final Output" --> Client
+    
+    %% External Connections
+    Retrieve -. "Fetches Document Chunks" .-> Chroma
+    Generate -. "Generates Drafts" .-> Ollama
+    CheckRel -. "Calculates Entailment" .-> NLI
+    Critic -. "Verifies Sentences" .-> NLI
