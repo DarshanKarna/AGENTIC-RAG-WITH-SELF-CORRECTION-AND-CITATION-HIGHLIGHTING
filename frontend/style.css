@@ -338,3 +338,11 @@ html, body {
 *:focus-visible { outline: 2px solid var(--accent-brass); outline-offset: 2px; }
 
 @keyframes slideUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* ── web demo (hosted) ── */
+.demo-note { max-width: 520px; font-size: 12.5px; line-height: 1.6; color: var(--text-secondary); background: var(--bg-surface); border: 1px solid var(--border-hairline); border-left: 2px solid var(--accent-brass); border-radius: var(--radius-badge); padding: 10px 14px; text-align: left; }
+.demo-note strong { color: var(--accent-brass); font-weight: 600; }
+.demo-qs { display: flex; flex-direction: column; gap: 8px; width: 100%; max-width: 520px; }
+.demo-q { font: inherit; font-size: 13px; text-align: left; color: var(--text-primary); background: var(--bg-surface-raised); border: 1px solid var(--border-hairline); border-radius: var(--radius-input); padding: 10px 14px; cursor: pointer; transition: border-color 160ms ease, transform 160ms ease; }
+.demo-q:hover { border-color: var(--accent-brass); }
+.demo-q:active { transform: scale(0.98); }
