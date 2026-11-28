@@ -3,7 +3,10 @@
    API: http://localhost:8000
    ═══════════════════════════════════════════════════════ */
 
-const API = 'http://localhost:8001';
+// Local runs talk to the FastAPI backend; the hosted web demo (e.g.
+// darshankarna.com.np/dafa/) talks to its own serverless API at ./api.
+const IS_LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+const API = IS_LOCAL ? 'http://localhost:8001' : location.pathname.replace(//[^/]*$/, '');
 marked.setOptions({ breaks: true, gfm: true });
 lucide.createIcons();
 
@@ -376,6 +379,7 @@ function appendErrorMsg(msg) {
 }
 
 sendBtn.addEventListener('click', () => sendQuestion(qInput.value));
+initDemo();
 qInput.addEventListener('keydown', e => {
   if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendQuestion(qInput.value); }
 });
