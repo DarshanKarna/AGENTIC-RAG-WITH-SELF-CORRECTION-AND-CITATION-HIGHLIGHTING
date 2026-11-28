@@ -68,6 +68,38 @@ pingBackend();
 setInterval(pingBackend, 15000);
 
 /* ══════════════════════════════════
+   WEB DEMO — say what is running, offer questions the corpus can answer
+══════════════════════════════════ */
+const DEMO_QUESTIONS = [
+  'प्रहरी कार्यालयले जाहेरी दरखास्त दर्ता गर्न इन्कार गरेमा के गर्ने?',
+  'What is the composition of the National Security Council under the Constitution of Nepal?',
+  'अनुचित सम्वृद्धि प्राप्त गरेको व्यक्तिलाई के कस्ता दायित्वहरू हुन्छन्?',
+  'What is the Local Consolidated Fund according to the Constitution of Nepal?',
+];
+function initDemo() {
+  if (IS_LOCAL) return;
+  document.body.classList.add('is-web-demo');
+  const stack = document.querySelector('.tech-stack');
+  if (stack) stack.textContent = 'Web demo · Gemini 2.5 Flash · BM25';
+  const welcomeEl = document.getElementById('welcome');
+  if (!welcomeEl) return;
+  const note = document.createElement('div');
+  note.className = 'demo-note';
+  note.innerHTML = `<strong>Web demo.</strong> Same agentic pipeline (translate, retrieve, grade, generate, NLI critic, self-correct) over the project's 9,295 legal passages, running on Gemini 2.5 Flash with BM25 retrieval. The full system runs Qwen-Legal (8B), bge-m3 and mDeBERTa locally on a GPU. The model picker only switches agentic / baseline mode here.`;
+  const list = document.createElement('div');
+  list.className = 'demo-qs';
+  DEMO_QUESTIONS.forEach(q => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'demo-q';
+    b.textContent = q;
+    b.addEventListener('click', () => sendQuestion(q));
+    list.appendChild(b);
+  });
+  welcomeEl.append(note, list);
+}
+
+/* ══════════════════════════════════
    CHAT — DOM refs
 ══════════════════════════════════ */
 const thread   = document.getElementById('thread');
