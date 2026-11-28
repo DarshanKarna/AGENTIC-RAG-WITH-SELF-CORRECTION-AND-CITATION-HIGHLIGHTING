@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "node scripts/build-web-demo.mjs",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/chat.js": { "includeFiles": "lib/**", "maxDuration": 120 }
+  },
+  "redirects": [
+    { "source": "/", "destination": "/dafa/", "permanent": false },
+    { "source": "/dafa", "destination": "/dafa/", "permanent": false }
+  ],
+  "rewrites": [{ "source": "/dafa/api/:fn", "destination": "/api/:fn" }]
+}
